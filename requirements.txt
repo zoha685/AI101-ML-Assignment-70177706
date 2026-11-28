@@ -6,3 +6,7 @@ scikit-learn
 ucimlrepo
 xlrd
 jupyter
+nltk
+wordcloud
+xgboost 
+lightgbm
